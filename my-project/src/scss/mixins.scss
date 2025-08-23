@@ -1,0 +1,11 @@
+@mixin custom-container($padding-x: 48px, $gutter: 24px) {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: $padding-x;
+  padding-right: $padding-x;
+}
+
+.my-container {
+  @include custom-container(48px, 24px);
+}

@@ -1,0 +1,15 @@
+.c-about {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: $spacer-xl 0;
+
+  &__box {
+    display: flex;
+    gap: $spacer-lg;
+  }
+
+  &__txt {
+    max-width: 38.875rem;
+  }
+}

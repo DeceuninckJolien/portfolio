@@ -1,0 +1,8 @@
+.c-nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.c-nav__wrapper {
+  display: flex;
+}

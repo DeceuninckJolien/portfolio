@@ -1,0 +1,16 @@
+.c-nav {
+  padding: $spacer-md $spacer-lg;
+  border-bottom: 1px solid $color-black;
+  width: 100%;
+  ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-transform: uppercase;
+  }
+
+  &__wrapper {
+    display: flex;
+    gap: $spacer-lg;
+  }
+}
